@@ -6,8 +6,16 @@
     <atom:link href="https://tomasdrobnik.github.io/News_agregator/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>Running overview of public information on the flydubai FZ1073 incident (30 Sep 2026). Distinguishes official, data, media and unconfirmed reports.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 23 Nov 2026 18:10:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 18:10:25 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>[Media] Ynet: flydubai reopens ticket sales for Tel Aviv, flights from 3 Dec</title>
+      <link>https://www.ynetnews.com/travel/article/r1p500siyxe</link>
+      <guid isPermaLink="false">fz1073-u118</guid>
+      <pubDate>Tue, 01 Dec 2026 18:10:25 +0000</pubDate>
+      <category>Media</category>
+      <description>[Media] According to Ynetnews (read directly), flydubai is reopening ticket sales and is to return to the Tel Aviv route on 3 December with up to six daily services, after Israeli security agencies approved new security arrangements. Israeli airlines are expected to start flying to the UAE in early 2027. We did not directly read confirmation from flydubai or the UAE. (Source: Ynetnews)</description>
+    </item>
     <item>
       <title>[Media] Israeli officials met flydubai in Dubai on 16 Nov on restoring Tel Aviv flights</title>
       <link>https://www.jns.org/news/israel-news/israel-uae-in-talks-to-resume-flydubai-flights-to-tel-aviv-in-december</link>
@@ -799,14 +807,6 @@
       <pubDate>Wed, 30 Sep 2026 18:11:24 +0000</pubDate>
       <category>Unconfirmed</category>
       <description>[Unconfirmed] According to search results (pages not read directly), media reportedly say two off-duty pilots travelling as passengers (one South African, one from New Zealand) got into the cockpit with help from cabin crew and passengers and restrained the other pilot. These are individual websites, not confirmed by authorities or flydubai; one search also cites a descent from FL340 to about 19,000 ft in ~90 s, yet another variant among the conflicting descent profiles. (Source: Newsweek / Migflug / Cedar News (přes vyhledávání))</description>
-    </item>
-    <item>
-      <title>[Media] Tabuk Airport: all passengers departed on a replacement aircraft, both pilots in hospital</title>
-      <link>https://saudigazette.com.sa/article/665001/saudi-arabia/tabuk-airport-all-flydubai-passengers-depart-on-replacement-aircraft</link>
-      <guid isPermaLink="false">fz1073-u018</guid>
-      <pubDate>Wed, 30 Sep 2026 16:11:54 +0000</pubDate>
-      <category>Media</category>
-      <description>[Media] According to Saudi Gazette (article read directly), Tabuk airport says the distress call came at 08:44 local time, the aircraft landed at 09:45 and all passengers left on a replacement aircraft at 17:40. Both the captain and the co-pilot were injured and taken to hospital; the airport says the competent authorities are investigating. The article also repeats flydubai's statement that causes and motives are unknown. (Source: Saudi Gazette)</description>
     </item>
   </channel>
 </rss>

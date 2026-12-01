@@ -6,8 +6,16 @@
     <atom:link href="https://tomasdrobnik.github.io/News_agregator/feed-sk.xml" rel="self" type="application/rss+xml"/>
     <description>Priebežný prehľad verejných informácií o incidente flydubai FZ1073 (30. 9. 2026). Rozlišuje oficiálne, dátové, mediálne a neoverené správy.</description>
     <language>sk</language>
-    <lastBuildDate>Mon, 23 Nov 2026 18:10:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 18:10:25 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>[Médiá] Ynet: flydubai znova otvoril predaj leteniek do Tel Avivu, lety od 3. 12.</title>
+      <link>https://www.ynetnews.com/travel/article/r1p500siyxe</link>
+      <guid isPermaLink="false">fz1073-u118</guid>
+      <pubDate>Tue, 01 Dec 2026 18:10:25 +0000</pubDate>
+      <category>Médiá</category>
+      <description>[Médiá] Podľa článku Ynetnews (priamo prečítaný) flydubai obnovuje predaj leteniek a od 3. decembra sa má vrátiť na linku do Tel Avivu až so šiestimi dennými spojmi, keď izraelské bezpečnostné zložky schválili nové bezpečnostné opatrenia. Izraelské aerolínie majú na trasu do SAE podľa článku nastúpiť na začiatku roka 2027. Potvrdenie od flydubai ani SAE sme priamo nečítali. (Zdroj: Ynetnews)</description>
+    </item>
     <item>
       <title>[Médiá] Izraelskí predstavitelia rokovali 16. 11. v Dubaji s flydubai o obnovení letov do Tel Avivu</title>
       <link>https://www.jns.org/news/israel-news/israel-uae-in-talks-to-resume-flydubai-flights-to-tel-aviv-in-december</link>
@@ -799,14 +807,6 @@
       <pubDate>Wed, 30 Sep 2026 18:11:24 +0000</pubDate>
       <category>Neoverené</category>
       <description>[Neoverené] Podľa výsledkov vyhľadávania (stránky neboli priamo čítané) majú médiá uvádzať, že do kokpitu sa s pomocou kabínovej posádky a cestujúcich dostali dvaja piloti cestujúci mimo služby (jeden z JAR, jeden z Nového Zélandu) a druhého pilota znehybnili. Ide o jednotlivé weby bez potvrdenia úradmi alebo flydubai; jedno vyhľadávanie navyše uvádza pokles z FL340 na cca 19 000 ft za ~90 s, čo je ďalší variant k rozporným profilom zostupu. (Zdroj: Newsweek / Migflug / Cedar News (přes vyhledávání))</description>
-    </item>
-    <item>
-      <title>[Médiá] Letisko Tabuk: všetci cestujúci odleteli náhradným lietadlom, obaja piloti v nemocnici</title>
-      <link>https://saudigazette.com.sa/article/665001/saudi-arabia/tabuk-airport-all-flydubai-passengers-depart-on-replacement-aircraft</link>
-      <guid isPermaLink="false">fz1073-u018</guid>
-      <pubDate>Wed, 30 Sep 2026 16:11:54 +0000</pubDate>
-      <category>Médiá</category>
-      <description>[Médiá] Podľa Saudi Gazette (článok priamo prečítaný) letisko Tabuk uvádza, že tiesňové volanie prišlo o 08:44 miestneho času, pristátie prebehlo o 09:45 a všetci cestujúci odleteli náhradným lietadlom o 17:40. Kapitán aj druhý pilot boli zranení a prevezení do nemocnice; letisko hovorí, že vyšetrovanie vedú príslušné orgány. Text preberá aj vyhlásenie flydubai, že príčiny a motívy sú neznáme. (Zdroj: Saudi Gazette)</description>
     </item>
   </channel>
 </rss>
