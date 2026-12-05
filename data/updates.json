@@ -1,8 +1,8 @@
 {
   "meta": {
     "incident": "flydubai FZ1073",
-    "last_check": "2026-12-01T18:10:25Z",
-    "next_check": "2026-12-01T19:10:25Z",
+    "last_check": "2026-12-05T18:10:06Z",
+    "next_check": "2026-12-05T19:10:06Z",
     "new_count": 1
   },
   "updates": [
@@ -2775,6 +2775,26 @@
         "en": {
           "title": "Ynet: flydubai reopens ticket sales for Tel Aviv, flights from 3 Dec",
           "text": "According to Ynetnews (read directly), flydubai is reopening ticket sales and is to return to the Tel Aviv route on 3 December with up to six daily services, after Israeli security agencies approved new security arrangements. Israeli airlines are expected to start flying to the UAE in early 2027. We did not directly read confirmation from flydubai or the UAE."
+        }
+      }
+    },
+    {
+      "id": "u119",
+      "found_at": "2026-12-05T18:10:06Z",
+      "published_at": "2026-12-03T00:00:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/3/flydubai-resumes-flights-to-israel-after-terrorist-axe-attack-on-board",
+      "title": "Al Jazeera: flydubai 3. 12. obnovil lety do Izraele, první let FZ1081 přistál v Tel Avivu",
+      "text": "Podle Al Jazeery (přímo přečteno) flydubai ve čtvrtek 3. 12. obnovil lety do Izraele po více než dvou měsících přerušení. První let FZ1081 přistál na Ben Gurionu kolem 13:40 místního času a ještě téhož dne byly naplánovány dva další. Izraelský ministr dopravy podle článku schválil návrat 24. 11. po jednání izraelských a emirátských představitelů v Dubaji; obnovení hlásí i další média (Times of Israel, The National, Khaleej Times – podle výsledků vyhledávání).",
+      "status": "reported",
+      "i18n": {
+        "sk": {
+          "title": "Al Jazeera: flydubai 3. 12. obnovil lety do Izraela, prvý let FZ1081 pristál v Tel Avive",
+          "text": "Podľa Al Jazeery (priamo prečítané) flydubai vo štvrtok 3. 12. obnovil lety do Izraela po viac ako dvoch mesiacoch prerušenia. Prvý let FZ1081 pristál na Ben Gurione okolo 13:40 miestneho času a ešte v ten deň boli naplánované dva ďalšie. Izraelský minister dopravy podľa článku schválil návrat 24. 11. po rokovaní izraelských a emirátskych predstaviteľov v Dubaji; obnovenie hlásia aj ďalšie médiá (Times of Israel, The National, Khaleej Times – podľa výsledkov vyhľadávania)."
+        },
+        "en": {
+          "title": "Al Jazeera: flydubai resumed Israel flights on 3 Dec, first flight FZ1081 landed in Tel Aviv",
+          "text": "According to Al Jazeera (read directly), flydubai resumed flights to Israel on Thursday 3 December after a suspension of more than two months. The first flight, FZ1081, landed at Ben Gurion around 13:40 local time, with two more scheduled the same day. The article says Israel's transport minister approved the return on 24 Nov after talks between Israeli and Emirati officials in Dubai; the resumption is also reported by other outlets (Times of Israel, The National, Khaleej Times – per search results)."
         }
       }
     }

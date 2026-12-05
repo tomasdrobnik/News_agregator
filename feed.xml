@@ -6,8 +6,16 @@
     <atom:link href="https://tomasdrobnik.github.io/News_agregator/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Průběžný přehled veřejných informací o incidentu flydubai FZ1073 (30. 9. 2026). Rozlišuje oficiální, datové, mediální a neověřené zprávy.</description>
     <language>cs</language>
-    <lastBuildDate>Tue, 01 Dec 2026 18:10:25 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 18:10:06 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>[Média] Al Jazeera: flydubai 3. 12. obnovil lety do Izraele, první let FZ1081 přistál v Tel Avivu</title>
+      <link>https://www.aljazeera.com/news/2026/12/3/flydubai-resumes-flights-to-israel-after-terrorist-axe-attack-on-board</link>
+      <guid isPermaLink="false">fz1073-u119</guid>
+      <pubDate>Sat, 05 Dec 2026 18:10:06 +0000</pubDate>
+      <category>Média</category>
+      <description>[Média] Podle Al Jazeery (přímo přečteno) flydubai ve čtvrtek 3. 12. obnovil lety do Izraele po více než dvou měsících přerušení. První let FZ1081 přistál na Ben Gurionu kolem 13:40 místního času a ještě téhož dne byly naplánovány dva další. Izraelský ministr dopravy podle článku schválil návrat 24. 11. po jednání izraelských a emirátských představitelů v Dubaji; obnovení hlásí i další média (Times of Israel, The National, Khaleej Times – podle výsledků vyhledávání). (Zdroj: Al Jazeera)</description>
+    </item>
     <item>
       <title>[Média] Ynet: flydubai znovu otevřel prodej letenek do Tel Avivu, lety od 3. 12.</title>
       <link>https://www.ynetnews.com/travel/article/r1p500siyxe</link>
@@ -799,14 +807,6 @@
       <pubDate>Wed, 30 Sep 2026 18:49:22 +0000</pubDate>
       <category>Neověřeno</category>
       <description>[Neověřeno] Média zveřejnila další záběry: video cestujícího těsně před přistáním, video zásahu cestujících a video z kabiny během sestupu (sdílené na X), fotku vystupujících cestujících v Tabuku a podle výsledků vyhledávání i fotky poškozené směrovky (Times of Israel; stránka nebyla přímo čtena). Poškození směrovky zmiňuje i přímo přečtený One Mile at a Time, oficiálně potvrzeno není (viz u006). Původ a pravost záběrů nikdo oficiálně neověřil; některá videa mohou být drastická. (Zdroj: Israel National News / The Media Line / One Mile at a Time / The Daily Telegraph / Times of Israel)&lt;br&gt;&lt;a href="https://www.israelnationalnews.com/news/433885"&gt;Video: Cestující natáčí situaci po zneškodnění útočníka, těsně před přistáním v Tabuku (neověřeno)&lt;/a&gt; (autor ve zdroji neuveden (via Israel National News), via Israel National News / The Media Line / One Mile at a Time / The Daily Telegraph / Times of Israel)&lt;br&gt;&lt;a href="https://www.youtube.com/shorts/ZoF6evD-1Nk"&gt;Video: Video z paluby: zásah cestujících (The Daily Telegraph, YouTube Shorts; neověřeno)&lt;/a&gt; (The Daily Telegraph (AU), via Israel National News / The Media Line / One Mile at a Time / The Daily Telegraph / Times of Israel)&lt;br&gt;&lt;a href="https://pic.twitter.com/iRdmgmmsxr"&gt;Video: Video z kabiny během prudkého sestupu, slyšet křik (sdíleno na X, původní autor neznámý; neověřeno)&lt;/a&gt; (Heidi Bachram (@HeidiBachram) na X, původní autor neuveden, via Israel National News / The Media Line / One Mile at a Time / The Daily Telegraph / Times of Israel)&lt;br&gt;&lt;a href="https://themedialine.org/top-stories/fight-in-the-cockpit-israel-bound-flydubai-jet-drops-thousands-of-feet-before-saudi-landing/"&gt;Foto: Cestující vystupují z letadla v Tabuku (hlavní foto článku The Media Line; neověřeno)&lt;/a&gt; (sociální sítě (dle popisku The Media Line), via Israel National News / The Media Line / One Mile at a Time / The Daily Telegraph / Times of Israel)&lt;br&gt;&lt;a href="https://www.timesofisrael.com/liveblog_entry/photos-of-flydubai-plane-after-landing-show-tail-has-broken-rudder/"&gt;Foto: Fotky ocasu po přistání – poškozená směrovka (Times of Israel, podle výsledků vyhledávání; neověřeno)&lt;/a&gt; (autor ve zdroji neuveden, via Israel National News / The Media Line / One Mile at a Time / The Daily Telegraph / Times of Israel)</description>
-    </item>
-    <item>
-      <title>[Neověřeno] Média: kokpit prolomili dva pilotující cestující mimo službu</title>
-      <link>https://www.newsweek.com/flydubai-plane-suspected-hijacking-live-latest-updates-videos-show-panic-pilot-stabbed-israel-12506168</link>
-      <guid isPermaLink="false">fz1073-u019</guid>
-      <pubDate>Wed, 30 Sep 2026 18:11:24 +0000</pubDate>
-      <category>Neověřeno</category>
-      <description>[Neověřeno] Podle výsledků vyhledávání (stránky nebyly přímo čteny) mají média uvádět, že do kokpitu se s pomocí kabinové posádky a cestujících dostali dva piloti cestující mimo službu (jeden z JAR, jeden z Nového Zélandu) a druhého pilota znehybnili. Jde o jednotlivé weby bez potvrzení úřady nebo flydubai; jedno vyhledávání navíc uvádí pokles z FL340 na cca 19 000 ft za ~90 s, což je další varianta k rozporným profilům sestupu. (Zdroj: Newsweek / Migflug / Cedar News (přes vyhledávání))</description>
     </item>
   </channel>
 </rss>
