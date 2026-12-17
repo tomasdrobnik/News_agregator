@@ -6,8 +6,16 @@
     <atom:link href="https://tomasdrobnik.github.io/News_agregator/cases/n722bd/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>Running overview of public information on the Learjet 60 N722BD accident in Palm Beach County, Florida (1 Nov 2026). Distinguishes official, data, media and unconfirmed reports.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 14 Nov 2026 00:24:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:06:59 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>[Official] NTSB (read directly): preliminary report for ERA27MA026 published</title>
+      <link>https://www.ntsb.gov/investigations/Pages/ERA27MA026.aspx</link>
+      <guid isPermaLink="false">n722bd-u021</guid>
+      <pubDate>Thu, 17 Dec 2026 08:06:59 +0000</pubDate>
+      <category>Official</category>
+      <description>[Official] The investigation page lists a preliminary report (in CAROL, updated 16 Dec 2026, "subject to change"): while descending through FL350 the crew requested weather deviations and reported icing, turbulence and a rapid descent; last ADS-B position 12:49:42 local time. The aircraft was operated by Aurora Aviation (Upper Jets) under Part 135; no flight data recorder was installed (not required for the flight), the cockpit voice recorder is damaged and being repaired, video analysis continues. No cause determined. The CAROL report itself was not read separately; details come from the investigation page. (Source: NTSB)</description>
+    </item>
     <item>
       <title>[Official] NTSB (read directly): investigation ERA27MA026 ongoing, voice recorder in lab, no preliminary report yet</title>
       <link>https://www.ntsb.gov/investigations/Pages/ERA27MA026.aspx</link>

@@ -6,8 +6,16 @@
     <atom:link href="https://tomasdrobnik.github.io/News_agregator/cases/n722bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Průběžný přehled veřejných informací o havárii Learjetu 60 N722BD v Palm Beach County, Florida (1. 11. 2026). Rozlišuje oficiální, datové, mediální a neověřené zprávy.</description>
     <language>cs</language>
-    <lastBuildDate>Sat, 14 Nov 2026 00:24:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:06:59 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>[Oficiální] NTSB (přímo čteno): zveřejněna předběžná zpráva k ERA27MA026</title>
+      <link>https://www.ntsb.gov/investigations/Pages/ERA27MA026.aspx</link>
+      <guid isPermaLink="false">n722bd-u021</guid>
+      <pubDate>Thu, 17 Dec 2026 08:06:59 +0000</pubDate>
+      <category>Oficiální</category>
+      <description>[Oficiální] Stránka šetření uvádí předběžnou zprávu (v databázi CAROL, aktualizace 16. 12. 2026, „může se změnit“): posádka při sestupu přes FL350 žádala odklon kvůli počasí a hlásila námrazu, turbulenci a rychlý sestup; poslední ADS-B poloha 12:49:42 místního času. Letoun byl provozován Aurora Aviation (Upper Jets) podle Part 135; zapisovač letových dat nebyl instalován (nebyl pro let vyžadován), záznamník hlasů je poškozený a opravuje se, analýza videa pokračuje. Příčina nebyla určena. Obsah zprávy v CAROL nebyl samostatně čten, údaje jsou ze stránky šetření. (Zdroj: NTSB)</description>
+    </item>
     <item>
       <title>[Oficiální] NTSB (přímo čteno): šetření ERA27MA026 pokračuje, záznamník hlasů v laboratoři, předběžná zpráva zatím není</title>
       <link>https://www.ntsb.gov/investigations/Pages/ERA27MA026.aspx</link>

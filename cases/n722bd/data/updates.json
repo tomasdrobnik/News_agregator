@@ -1,8 +1,8 @@
 {
   "meta": {
     "incident": "Learjet 60 N722BD, havárie 1. 11. 2026, Palm Beach County, Florida (AUS → North Eleuthera)",
-    "last_check": "2026-11-14T00:24:28Z",
-    "next_check": "2026-11-14T03:24:00Z",
+    "last_check": "2026-12-17T08:06:59Z",
+    "next_check": "2026-12-17T11:06:59Z",
     "new_count": 1
   },
   "updates": [
@@ -442,6 +442,26 @@
         "en": {
           "title": "NTSB (read directly): investigation ERA27MA026 ongoing, voice recorder in lab, no preliminary report yet",
           "text": "The NTSB investigation page (read directly) shows status ongoing, operator Aurora Aviation (dba Upper Jet) and media briefings on 2 and 3 Nov. Latest update, 9 Nov: the cockpit voice recorder was found at the initial impact site and is being evaluated in the Washington lab; excavation is complete. No preliminary report is published yet and no cause is stated. This confirms earlier media claims about the operator (u016) and the recorder (u018)."
+        }
+      }
+    },
+    {
+      "id": "u021",
+      "found_at": "2026-12-17T08:06:59Z",
+      "published_at": null,
+      "source": "NTSB",
+      "url": "https://www.ntsb.gov/investigations/Pages/ERA27MA026.aspx",
+      "title": "NTSB (přímo čteno): zveřejněna předběžná zpráva k ERA27MA026",
+      "text": "Stránka šetření uvádí předběžnou zprávu (v databázi CAROL, aktualizace 16. 12. 2026, „může se změnit“): posádka při sestupu přes FL350 žádala odklon kvůli počasí a hlásila námrazu, turbulenci a rychlý sestup; poslední ADS-B poloha 12:49:42 místního času. Letoun byl provozován Aurora Aviation (Upper Jets) podle Part 135; zapisovač letových dat nebyl instalován (nebyl pro let vyžadován), záznamník hlasů je poškozený a opravuje se, analýza videa pokračuje. Příčina nebyla určena. Obsah zprávy v CAROL nebyl samostatně čten, údaje jsou ze stránky šetření.",
+      "status": "official",
+      "i18n": {
+        "sk": {
+          "title": "NTSB (priamo čítané): zverejnená predbežná správa k ERA27MA026",
+          "text": "Stránka vyšetrovania uvádza predbežnú správu (v databáze CAROL, aktualizácia 16. 12. 2026, „môže sa zmeniť“): posádka pri zostupe cez FL350 žiadala odklon kvôli počasiu a hlásila námrazu, turbulenciu a rýchly zostup; posledná ADS-B poloha 12:49:42 miestneho času. Lietadlo prevádzkovala Aurora Aviation (Upper Jets) podľa Part 135; zapisovač letových údajov nebol inštalovaný (nebol pre let vyžadovaný), záznamník hlasov je poškodený a opravuje sa, analýza videa pokračuje. Príčina nebola určená. Obsah správy v CAROL nebol samostatne čítaný, údaje sú zo stránky vyšetrovania."
+        },
+        "en": {
+          "title": "NTSB (read directly): preliminary report for ERA27MA026 published",
+          "text": "The investigation page lists a preliminary report (in CAROL, updated 16 Dec 2026, \"subject to change\"): while descending through FL350 the crew requested weather deviations and reported icing, turbulence and a rapid descent; last ADS-B position 12:49:42 local time. The aircraft was operated by Aurora Aviation (Upper Jets) under Part 135; no flight data recorder was installed (not required for the flight), the cockpit voice recorder is damaged and being repaired, video analysis continues. No cause determined. The CAROL report itself was not read separately; details come from the investigation page."
         }
       }
     }
