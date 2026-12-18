@@ -6,8 +6,16 @@
     <atom:link href="https://tomasdrobnik.github.io/News_agregator/cases/n722bd/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>Running overview of public information on the Learjet 60 N722BD accident in Palm Beach County, Florida (1 Nov 2026). Distinguishes official, data, media and unconfirmed reports.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:06:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:07:24 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>[Unconfirmed] Per media: aircraft descended at over 50,000 ft/min (search results)</title>
+      <link>https://gvwire.com/2026/12/16/learjet-nosedived-at-more-than-50000-feet-per-minute-before-florida-crash-that-killed-9/</link>
+      <guid isPermaLink="false">n722bd-u022</guid>
+      <pubDate>Fri, 18 Dec 2026 08:07:24 +0000</pubDate>
+      <category>Unconfirmed</category>
+      <description>[Unconfirmed] According to search results (page not read directly), GV Wire reports that the updated NTSB preliminary report says the Learjet descended at over 50,000 ft/min before impact. I did not find this figure directly on the NTSB investigation page (which only says video is consistent with ADS-B), and it differs from earlier FR24 data (&amp;gt; 32,000 ft/min), so it stays unconfirmed – supplements u021. (Source: GV Wire)</description>
+    </item>
     <item>
       <title>[Official] NTSB (read directly): preliminary report for ERA27MA026 published</title>
       <link>https://www.ntsb.gov/investigations/Pages/ERA27MA026.aspx</link>

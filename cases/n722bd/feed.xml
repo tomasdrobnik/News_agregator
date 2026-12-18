@@ -6,8 +6,16 @@
     <atom:link href="https://tomasdrobnik.github.io/News_agregator/cases/n722bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Průběžný přehled veřejných informací o havárii Learjetu 60 N722BD v Palm Beach County, Florida (1. 11. 2026). Rozlišuje oficiální, datové, mediální a neověřené zprávy.</description>
     <language>cs</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:06:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:07:24 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>[Neověřeno] Podle média: letoun klesal rychlostí přes 50 000 ft/min (výsledky vyhledávání)</title>
+      <link>https://gvwire.com/2026/12/16/learjet-nosedived-at-more-than-50000-feet-per-minute-before-florida-crash-that-killed-9/</link>
+      <guid isPermaLink="false">n722bd-u022</guid>
+      <pubDate>Fri, 18 Dec 2026 08:07:24 +0000</pubDate>
+      <category>Neověřeno</category>
+      <description>[Neověřeno] Podle výsledků vyhledávání (stránka nebyla přímo čtena) GV Wire uvádí, že podle aktualizované předběžné zprávy NTSB klesal Learjet před dopadem přes 50 000 ft/min. Údaj jsem na stránce šetření NTSB přímo nenašel (ta uvádí jen shodu videa s ADS-B) a je v rozporu s dřívějšími daty FR24 (&amp;gt; 32 000 ft/min), proto zůstává nepotvrzený – doplňuje u021. (Zdroj: GV Wire)</description>
+    </item>
     <item>
       <title>[Oficiální] NTSB (přímo čteno): zveřejněna předběžná zpráva k ERA27MA026</title>
       <link>https://www.ntsb.gov/investigations/Pages/ERA27MA026.aspx</link>

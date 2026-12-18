@@ -1,8 +1,8 @@
 {
   "meta": {
     "incident": "Learjet 60 N722BD, havárie 1. 11. 2026, Palm Beach County, Florida (AUS → North Eleuthera)",
-    "last_check": "2026-12-17T08:06:59Z",
-    "next_check": "2026-12-17T11:06:59Z",
+    "last_check": "2026-12-18T08:07:24Z",
+    "next_check": "2026-12-18T11:07:24Z",
     "new_count": 1
   },
   "updates": [
@@ -462,6 +462,26 @@
         "en": {
           "title": "NTSB (read directly): preliminary report for ERA27MA026 published",
           "text": "The investigation page lists a preliminary report (in CAROL, updated 16 Dec 2026, \"subject to change\"): while descending through FL350 the crew requested weather deviations and reported icing, turbulence and a rapid descent; last ADS-B position 12:49:42 local time. The aircraft was operated by Aurora Aviation (Upper Jets) under Part 135; no flight data recorder was installed (not required for the flight), the cockpit voice recorder is damaged and being repaired, video analysis continues. No cause determined. The CAROL report itself was not read separately; details come from the investigation page."
+        }
+      }
+    },
+    {
+      "id": "u022",
+      "found_at": "2026-12-18T08:07:24Z",
+      "published_at": "2026-12-16T00:00:00Z",
+      "source": "GV Wire",
+      "url": "https://gvwire.com/2026/12/16/learjet-nosedived-at-more-than-50000-feet-per-minute-before-florida-crash-that-killed-9/",
+      "title": "Podle média: letoun klesal rychlostí přes 50 000 ft/min (výsledky vyhledávání)",
+      "text": "Podle výsledků vyhledávání (stránka nebyla přímo čtena) GV Wire uvádí, že podle aktualizované předběžné zprávy NTSB klesal Learjet před dopadem přes 50 000 ft/min. Údaj jsem na stránce šetření NTSB přímo nenašel (ta uvádí jen shodu videa s ADS-B) a je v rozporu s dřívějšími daty FR24 (> 32 000 ft/min), proto zůstává nepotvrzený – doplňuje u021.",
+      "status": "unconfirmed",
+      "i18n": {
+        "sk": {
+          "title": "Podľa média: lietadlo klesalo rýchlosťou nad 50 000 ft/min (výsledky vyhľadávania)",
+          "text": "Podľa výsledkov vyhľadávania (stránka nebola priamo čítaná) GV Wire uvádza, že podľa aktualizovanej predbežnej správy NTSB klesal Learjet pred dopadom rýchlosťou nad 50 000 ft/min. Údaj som na stránke vyšetrovania NTSB priamo nenašiel (tá uvádza len zhodu videa s ADS-B) a je v rozpore s predchádzajúcimi údajmi FR24 (> 32 000 ft/min), preto zostáva nepotvrdený – dopĺňa u021."
+        },
+        "en": {
+          "title": "Per media: aircraft descended at over 50,000 ft/min (search results)",
+          "text": "According to search results (page not read directly), GV Wire reports that the updated NTSB preliminary report says the Learjet descended at over 50,000 ft/min before impact. I did not find this figure directly on the NTSB investigation page (which only says video is consistent with ADS-B), and it differs from earlier FR24 data (> 32,000 ft/min), so it stays unconfirmed – supplements u021."
         }
       }
     }

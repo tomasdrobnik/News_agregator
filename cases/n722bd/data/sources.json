@@ -225,6 +225,15 @@
       "added_at": "2026-11-14T00:24:28Z",
       "active": true,
       "note": "Oficiální stránka šetření (provozovatel, stav, aktualizace, odkaz na předběžnou zprávu). Přímo přečteno přes WebFetch."
+    },
+    {
+      "name": "GV Wire",
+      "url": "https://gvwire.com/",
+      "type": "media",
+      "access": "websearch",
+      "added_at": "2026-12-18T08:07:24Z",
+      "active": true,
+      "note": "Regionální médium (Fresno), přebírá zprávy o předběžné zprávě NTSB. Přímé čtení nedostupné přes fetch_source (není v registru jako curl) – jen WebSearch; obsah nebyl přímo čten."
     }
   ]
 }
